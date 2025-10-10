@@ -7,9 +7,9 @@ public class ifCetakKRS{
         System.out.println("Apakah UKT sudah lunas? (true/false): ");
         boolean uktLunas = sc.nextBoolean();
 
-        if (uktLunas){
-        System.out.println("Pembayaran UKT terverifikasi");
-        System.out.println("Silakan cetak KRS dan minta tanda tangan DPA");
-        }
+        String pesan;
+        pesan = (uktLunas==true)? "Silahkan cetak KRS" : "Silahkan bayar UKT terlebih dahulu";
+        System.out.println(pesan);
+        sc.close();
     }
 }
